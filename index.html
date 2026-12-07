@@ -263,6 +263,63 @@
             line-height: 1.5;
         }
 
+        /* Pastillas minimalistas para llevar a la pileta (dentro de Dress code) */
+        .dress-card .card-text {
+            margin-bottom: 14px;
+        }
+
+        .pool-essentials {
+            border-top: 1px solid rgba(34, 34, 34, 0.12);
+            padding-top: 12px;
+            margin: 0 auto 18px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .pool-label {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            color: #6b705c;
+            margin-bottom: 9px;
+            font-weight: bold;
+        }
+
+        .pool-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 7px;
+        }
+
+        .pool-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(179, 186, 154, 0.24);
+            border: 1px solid rgba(130, 140, 106, 0.28);
+            color: #2f3327;
+            font-size: 0.86rem;
+            line-height: 1;
+            white-space: nowrap;
+        }
+
+        .pool-pill svg {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+            color: #5b6349;
+        }
+
+        @media (max-width: 600px) {
+            .pool-pill {
+                font-size: 0.82rem;
+                padding: 5px 10px;
+            }
+        }
+
         /* Recuadro de Alias dentro de la tarjeta sorpresa de Regalos */
         .alias-box {
             background: rgba(0, 0, 0, 0.045);
@@ -634,9 +691,37 @@
                 </div>
 
                 <!-- 1. Dress Code -->
-                <div class="card-3d card">
+                <div class="card-3d card dress-card">
                     <h2 class="card-title">Dress code</h2>
                     <p class="card-text">Pollera o bermuda color blanco, beige o marrón, y una remera playera o un top con tonos claros.</p>
+                    <div class="pool-essentials">
+                        <div class="pool-label">No te olvides para la pileta</div>
+                        <div class="pool-pills">
+                            <span class="pool-pill">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M8 3v5c2.2 2.4 5.8 2.4 8 0V3"></path>
+                                    <path d="M8 8c-1.5 2.5-2 4.5-1.5 7 2 1.4 3.5 3.3 4 6h3c.5-2.7 2-4.6 4-6 .5-2.5 0-4.5-1.5-7"></path>
+                                </svg>
+                                Traje de baño
+                            </span>
+                            <span class="pool-pill">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="4"></circle>
+                                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                                </svg>
+                                Protector solar
+                            </span>
+                            <span class="pool-pill">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                                    <path d="M6 6v13a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V6"></path>
+                                    <line x1="6" y1="15.5" x2="18" y2="15.5"></line>
+                                    <line x1="6" y1="18" x2="18" y2="18"></line>
+                                </svg>
+                                Toalla
+                            </span>
+                        </div>
+                    </div>
                     <button class="btn" id="btn-ejemplos">Ver ejemplos</button>
                 </div>
 
